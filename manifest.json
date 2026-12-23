@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-23T11:48:35.762Z",
+  "channel": "public",
+  "assetBundle": {
+    "version": "b-b622731df084",
+    "minAppVersionCode": 114,
+    "maxAppVersionCode": null,
+    "bundleFile": "assets-b-b622731df084-b622731df084.zip",
+    "bundleSha256": "7aa8e7251e220e27f635f41e9db97de58cb24c586249c1fb7989e263fe34197e",
+    "files": [
+      {
+        "path": "atlas108.js",
+        "size": 2754895,
+        "sha256": "d0830a6c05546e9edb8fe20a8f545f3e0dc7c4c3134d584bad9c13a99d7a71e0"
+      },
+      {
+        "path": "bashism/bashism_rules.json",
+        "size": 7167,
+        "sha256": "4bebf022551ae3aecda726da1b0497086b8fe1f0c745f264a5585c43adaaee9b"
+      },
+      {
+        "path": "default_mount/etc/hostname",
+        "size": 6,
+        "sha256": "89d23dab37f3e2e24e4581c7c1a63d186d5e38374d34dac158a5a9be1bf10c13"
+      },
+      {
+        "path": "default_mount/etc/pip/pip.conf",
+        "size": 38,
+        "sha256": "36e57a2846a0c36b9318da84f15c93ece479e134d58aecd5b59212a5f576bdc4"
+      },
+      {
+        "path": "default_mount/etc/profile.d/minis.sh",
+        "size": 3201,
+        "sha256": "7a4094ab20d786218b4a1437cb7a4e4e60e1b1a70d9fc22a492cae987a9b5d11"
+      },
+      {
+        "path": "default_mount/root/.ashrc",
+        "size": 221,
+        "sha256": "3a49f9fe813ee00034cdd958744328a5b2b11edb34a1999b278f8ea7db0973f9"
+      },
+      {
+        "path": "default_mount/usr/local/bin/gnome-open",
+        "size": 179,
+        "sha256": "3ee1d1f6ccd0cabee8e3211116dec47260b58f7e4d5d381cf75114cb44c369ad"
+      },
+      {
+        "path": "default_mount/usr/local/bin/kde-open",
+        "size": 177,
+        "sha256": "7accd97131c2bab068becc74e91dd2d70336a3d6517b8ce7518c6831de8c1d1c"
+      },
+      {
+        "path": "default_mount/usr/local/bin/minis-mcp-cli",
+        "size": 1905,
+        "sha256": "543c9f38bdce6a975e44e35a2abafd95a61428c576d7a5fe8340d9342a237942"
+      },
+      {
+        "path": "default_mount/usr/local/bin/minis-open",
+        "size": 4122,
+        "sha256": "2f88de7d79b05c4d3fa3e1588cbfb7d8448ccbd9908ae9166bfe10bab4b8aa64"
+      },
+      {
+        "path": "default_mount/usr/local/bin/sensible-browser",
+        "size": 188,
+        "sha256": "2684ffabe83c71cd326ce8a766cff68bae4af14930554dff78daafce81bf9806"
+      },
+      {
+        "path": "default_mount/usr/local/bin/www-browser",
+        "size": 180,
+        "sha256": "0bed1efc707c3c40b4dbc2a25bc60ae5716975b36a28003cdf6cdeab8d524f18"
+      },
+      {
+        "path": "default_mount/usr/local/bin/x-www-browser",
+        "size": 182,
+        "sha256": "b09d701eec230aa69ce399015a228db7cfcdc1f61a31a738f94f402678914141"
+      },
+      {
+        "path": "default_mount/usr/local/bin/xdg-open",
+        "size": 180,
+        "sha256": "bacfd4733192acca34de11c4b81c856ac3a7d01670266b72d9831494da7a8406"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/daemon.py",
+        "size": 31138,
+        "sha256": "baead321da818a596d31906390f86a408175e1fb008cfa57b6bfaa06f4186735"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/main.py",
+        "size": 28647,
+        "sha256": "e1c77cb1c3deb413a6b53d12eb7ead79cbafaea83ee2195aca293afb12dbfcbb"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/transport/__init__.py",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/transport/http.py",
+        "size": 19369,
+        "sha256": "bf950d1def493bf5261041e440b286dd6d3a8437ffbee7a4215df9cffeb759cd"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/transport/stdio.py",
+        "size": 5259,
+        "sha256": "5cd5f22b88450d22ea31d57974438ada39c497c9dbfe189fe8d69830d465ba16"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/utils/__init__.py",
+        "size": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/utils/config.py",
+        "size": 7048,
+        "sha256": "a9750b47fa22beef93bafb996f403a41b3e0e8929139d93c4c446db1a8aa8993"
+      },
+      {
+        "path": "default_mount/usr/local/lib/minis-mcp-cli/utils/deps.py",
+        "size": 2470,
+        "sha256": "6cf02fd11ae3d4cbd2e15f047597c420ce6a3c522b7e584e8a16090b9a339614"
+      },
+      {
+        "path": "models-dev-api.json",
+        "size": 6942615,
+        "sha256": "a879d93108d059b88275b9ee6992aea81d110b0c611f5916aa0fc83de71a43ad"
+      },
+      {
+        "path": "xinis_roles.json",
+        "size": 13617,
+        "sha256": "ba26c093a820c8c352efa8eccdfd88da9f8ddc40dc5fe8e7d74ad350456db6ca"
+      }
+    ]
+  },
+  "apkRelease": {
+    "versionCode": 114,
+    "versionName": "0.1.14-dev",
+    "file": "Xinis-114-arm64.apk",
+    "size": 67728038,
+    "sha256": "ea97a7d49cbc8402c45196b40b3283b9d5ac8d5570660a839013e1d4a36e62f4",
+    "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.14-dev/Xinis-114-arm64.apk"
+  },
+  "changelog": [
+    "修复多条 SSE 泄漏导致的回复重复叠加与原始 usage JSON 红泡",
+    "重构反重力工作台为原生聊天级 UI（Markdown/折叠思考/工具与 Diff 卡/悬浮胶囊输入）",
+    "修复主页顶栏拥挤并新增 PC 协同全局开关（单会话覆盖优先）",
+    "加固 Owner-Only 合规与跨源 302 凭据剥离，支持 CF Access 与独立云端更新源"
+  ],
+  "signature": "MEYCIQDzcLqinwOlfTdFDyPy3DymnPRRBNqpvAPaXF1uHLG9SwIhAN8rjq9Dq+q89m5WW+XH1l6qWVjKIQ4c9b+TskCJ0Vzg"
+}
