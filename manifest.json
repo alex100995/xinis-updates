@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T11:48:35.762Z",
+  "generatedAt": "2026-12-23T19:42:47.297Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-b622731df084",
@@ -132,19 +132,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 114,
-    "versionName": "0.1.14-dev",
-    "file": "Xinis-114-arm64.apk",
-    "size": 67728038,
-    "sha256": "ea97a7d49cbc8402c45196b40b3283b9d5ac8d5570660a839013e1d4a36e62f4",
+    "versionCode": 116,
+    "versionName": "0.1.16-dev",
+    "file": "Xinis-116-arm64.apk",
+    "size": 68002470,
+    "sha256": "c9ef3b14395cd1e7ef3b7fe0c1ab4ba2d126452e26b14a25cd69f891cae8e631",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.14-dev/Xinis-114-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.16-dev/Xinis-116-arm64.apk"
   },
   "changelog": [
-    "修复多条 SSE 泄漏导致的回复重复叠加与原始 usage JSON 红泡",
-    "重构反重力工作台为原生聊天级 UI（Markdown/折叠思考/工具与 Diff 卡/悬浮胶囊输入）",
-    "修复主页顶栏拥挤并新增 PC 协同全局开关（单会话覆盖优先）",
-    "加固 Owner-Only 合规与跨源 302 凭据剥离，支持 CF Access 与独立云端更新源"
+    "酒馆原生兼容引擎与一体化四分页酒馆工坊：支持世界书/三层正则/模板引擎/状态栏隔离渲染与预填回填",
+    "Agent Team 提示词缓存命中与并发调度全面优化，补齐跨通道系统角色兼容",
+    "内嵌架构图谱工作台升级至 v1.3.1 对齐：常驻画布保活、7类批注、本地体检与离线导出",
+    "修复热更新并发合流世代守卫、状态栏字节0宿主沙箱与一次性令牌、会话采样物理隔离等关键缺陷"
   ],
-  "signature": "MEYCIQDzcLqinwOlfTdFDyPy3DymnPRRBNqpvAPaXF1uHLG9SwIhAN8rjq9Dq+q89m5WW+XH1l6qWVjKIQ4c9b+TskCJ0Vzg"
+  "signature": "MEQCIC6iyAp1FLibw6jH+jdt4MUHcx7tTEJ7kZ+rsnTOINgHAiBLrsfIfi/3vVsWwCXSUMWzXH9yCSrsXpuCZndLYHttbQ=="
 }
