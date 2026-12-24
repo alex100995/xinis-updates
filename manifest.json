@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-23T19:42:47.297Z",
+  "generatedAt": "2026-12-24T10:23:16.441Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-b622731df084",
@@ -132,19 +132,18 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 116,
-    "versionName": "0.1.16-dev",
-    "file": "Xinis-116-arm64.apk",
-    "size": 68002470,
-    "sha256": "c9ef3b14395cd1e7ef3b7fe0c1ab4ba2d126452e26b14a25cd69f891cae8e631",
+    "versionCode": 117,
+    "versionName": "0.1.17-dev",
+    "file": "Xinis-117-arm64.apk",
+    "size": 68006566,
+    "sha256": "7881c55cb2ec23dca1b9005b916a66a0aa402a6cf6b3f1195b17eaeaa0a2d499",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.16-dev/Xinis-116-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.17-dev/Xinis-117-arm64.apk"
   },
   "changelog": [
-    "酒馆原生兼容引擎与一体化四分页酒馆工坊：支持世界书/三层正则/模板引擎/状态栏隔离渲染与预填回填",
-    "Agent Team 提示词缓存命中与并发调度全面优化，补齐跨通道系统角色兼容",
-    "内嵌架构图谱工作台升级至 v1.3.1 对齐：常驻画布保活、7类批注、本地体检与离线导出",
-    "修复热更新并发合流世代守卫、状态栏字节0宿主沙箱与一次性令牌、会话采样物理隔离等关键缺陷"
+    "修复 AI 回复后发送按钮偶发无反应（活跃会话令牌化 + 实时文本发送 + 预压缩锁归位）",
+    "修复 project_arch v1.3.0 lint 并发误拦、L0 直跳 impl/ 漏报、按岗裁剪动作与 End 节点索引",
+    "强化灵动岛完成与失败通知（失败优先于暂停、重试/续接正常播报、60s 展示与强停安全停服）"
   ],
-  "signature": "MEQCIC6iyAp1FLibw6jH+jdt4MUHcx7tTEJ7kZ+rsnTOINgHAiBLrsfIfi/3vVsWwCXSUMWzXH9yCSrsXpuCZndLYHttbQ=="
+  "signature": "MEYCIQC32+Zvnon3DJ8UYUIHCJw6heebyttyLhCKSs9FSeDuYAIhANXe3rXyo5hlqKouHgduAn/x0ixAgBiVsosVAQ+W+9AN"
 }
