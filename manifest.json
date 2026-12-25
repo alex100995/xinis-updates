@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T17:44:04.780Z",
+  "generatedAt": "2026-12-25T20:15:29.631Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-3d77e1ae7499",
@@ -137,19 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 121,
-    "versionName": "0.1.21-dev",
-    "file": "Xinis-121-arm64.apk",
-    "size": 69809350,
-    "sha256": "4f597d1906069659af60913eb66be3c8095cdc1430dc0fd3a2f1ae2d17253d88",
+    "versionCode": 122,
+    "versionName": "0.1.22-dev",
+    "file": "Xinis-122-arm64.apk",
+    "size": 69821638,
+    "sha256": "039e70b1ac24029717bedef8f41ecb2434bc893423ce68ecd4a14c80d1be5a79",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.21-dev/Xinis-121-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.22-dev/Xinis-122-arm64.apk"
   },
   "changelog": [
-    "叙事工坊 2.0 团队总管架构：极简派单与长驻作家直通流式输出，支持接力/比稿/起草润色/双视角四种多作家协作与双池硬隔离。",
-    "统一资产双阶段编译与热更内置作家：1 预设 = 1 长驻作家高保真结构与分组调参，内置 4 位原生作家与 6 类辅助角色支持热更新。",
-    "记忆 2.0、动态世界与暗线伏笔：四层记忆与纯 Kotlin 混合召回、唯一世界时钟、暗线六态防剧透视图与无损换窗交接。",
-    "银麒增强原生插图与一键长篇连载：十态默认折叠插图槽位（含加密密钥与无备份媒体库）、分章编排/跳章重写与纯文字原生状态抽屉（彻底移除 WebView）。"
+    "叙事工坊 2.0 实机全链路验收修复：剧情整理同步写入 AM 编年史账本与角色活页档案（支持单批回滚完整还原）。",
+    "一键长篇连载体验修复：统一总编立项 JSON 契约、修复自动拟题细纲书名缺失、连载书架随章节封档实时刷新进度。",
+    "互动暗线与多作家 UI 打磨：新增「+ 新增暗线」直录弹窗，全界面作家名中文化并去除内部类名/枚举/后缀泄露。",
+    "同步发布叙事工坊 2.0 完整底座：团队总管与双池隔离、统一资产编译、记忆 2.0、原生插图（默认折叠）与纯文字状态抽屉。"
   ],
-  "signature": "MEQCIB/Uj7vHBzDXSRs6gIRkRJPHQOKx2xj9eKD5mHtX8fW3AiAqV5lkUFAjY80b32qSmkZUuKGX3MLWTSKiewnV6E3mFQ=="
+  "signature": "MEUCIQChZZbP8LCNScpNzgCubWmJY1Q0IOC3Np5rznNt33SLGQIgQH6e/NoLBZ9wPJ8Uu2mV/Yf6aMsRmiMng/8Tosb/erE="
 }
