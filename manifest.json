@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T09:10:56.665Z",
+  "generatedAt": "2026-12-25T17:44:04.780Z",
   "channel": "public",
   "assetBundle": {
-    "version": "b-b622731df084",
+    "version": "b-3d77e1ae7499",
     "minAppVersionCode": 111,
     "maxAppVersionCode": null,
-    "bundleFile": "assets-b-b622731df084-b622731df084.zip",
-    "bundleSha256": "c5e98a0ca67d520585a250d86cf6d4b467ca971d9db498f3dcaea65d15ddffe8",
+    "bundleFile": "assets-b-3d77e1ae7499-3d77e1ae7499.zip",
+    "bundleSha256": "b8af956fda337edc1be54bc5c900589b5ceda9da1e606c42d8c31bcfc5cc12f8",
     "files": [
       {
         "path": "atlas108.js",
@@ -125,6 +125,11 @@
         "sha256": "a879d93108d059b88275b9ee6992aea81d110b0c611f5916aa0fc83de71a43ad"
       },
       {
+        "path": "xinis_narrative_builtins.json",
+        "size": 61241,
+        "sha256": "8df338f60d516f04c699e6f6e9b7569c1004014da62a995ff28dfe9a73633e68"
+      },
+      {
         "path": "xinis_roles.json",
         "size": 13617,
         "sha256": "ba26c093a820c8c352efa8eccdfd88da9f8ddc40dc5fe8e7d74ad350456db6ca"
@@ -132,20 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 120,
-    "versionName": "0.1.20-dev",
-    "file": "Xinis-120-arm64.apk",
-    "size": 68973626,
-    "sha256": "dca87e868b5fe9bc5a91fc771f273b1e3b3f87107e817d2fbf7ea8073ba7c754",
+    "versionCode": 121,
+    "versionName": "0.1.21-dev",
+    "file": "Xinis-121-arm64.apk",
+    "size": 69809350,
+    "sha256": "4f597d1906069659af60913eb66be3c8095cdc1430dc0fd3a2f1ae2d17253d88",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.20-dev/Xinis-120-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.21-dev/Xinis-121-arm64.apk"
   },
   "changelog": [
-    "通用 SillyTavern 兼容增强：内置离线 ES6 EJS 沙箱、MVU YAML 解析与 .charx 导入，统一脚本与动态条目计数。",
-    "浅色阅读纸面 × 暗色外壳色彩修复：完整 17 角色配色、跨极性发送键/占位符对比度及弹窗焦点状态栏同步。",
-    "设置与子代理任务大合并：统一收口至系统设置，优化白话文案、角色卡与预设正则分层展示。",
-    "原卡状态栏安全折叠：收紧离线禁脚本请求校验，含脚本状态栏默认折叠轻提示并支持 48dp 自适应外壳。",
-    "净化内部标签与变量噪音：自动标题、废稿箱与热区变量屏蔽内部 XML 与技术字段，修复动作筹码重复追加。"
+    "叙事工坊 2.0 团队总管架构：极简派单与长驻作家直通流式输出，支持接力/比稿/起草润色/双视角四种多作家协作与双池硬隔离。",
+    "统一资产双阶段编译与热更内置作家：1 预设 = 1 长驻作家高保真结构与分组调参，内置 4 位原生作家与 6 类辅助角色支持热更新。",
+    "记忆 2.0、动态世界与暗线伏笔：四层记忆与纯 Kotlin 混合召回、唯一世界时钟、暗线六态防剧透视图与无损换窗交接。",
+    "银麒增强原生插图与一键长篇连载：十态默认折叠插图槽位（含加密密钥与无备份媒体库）、分章编排/跳章重写与纯文字原生状态抽屉（彻底移除 WebView）。"
   ],
-  "signature": "MEYCIQDxX3TvJQqNJOo2ON61nz9W2/KepUrokECpwFkGmRQDmAIhALlmf7WDCaTcZl599hby8331SVa6pN/zhfr96+DdHWiw"
+  "signature": "MEQCIB/Uj7vHBzDXSRs6gIRkRJPHQOKx2xj9eKD5mHtX8fW3AiAqV5lkUFAjY80b32qSmkZUuKGX3MLWTSKiewnV6E3mFQ=="
 }
