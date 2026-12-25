@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T02:15:54.831Z",
+  "generatedAt": "2026-12-25T09:10:56.665Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-b622731df084",
     "minAppVersionCode": 111,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-b622731df084-b622731df084.zip",
-    "bundleSha256": "fe13bff058cd9321fa06d9894f17bf373fae6edc9e092c8de40a62f375011285",
+    "bundleSha256": "c5e98a0ca67d520585a250d86cf6d4b467ca971d9db498f3dcaea65d15ddffe8",
     "files": [
       {
         "path": "atlas108.js",
@@ -132,18 +132,20 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 119,
-    "versionName": "0.1.19-dev",
-    "file": "Xinis-119-arm64.apk",
-    "size": 68293286,
-    "sha256": "c588bff4110f81d27589d80897890f82f65749cde22decacdb65e0646e161fb0",
+    "versionCode": 120,
+    "versionName": "0.1.20-dev",
+    "file": "Xinis-120-arm64.apk",
+    "size": 68973626,
+    "sha256": "dca87e868b5fe9bc5a91fc771f273b1e3b3f87107e817d2fbf7ea8073ba7c754",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.19-dev/Xinis-119-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.20-dev/Xinis-120-arm64.apk"
   },
   "changelog": [
-    "全新 Agent 原生叙事工坊：无损原生 ST 预设桥接、四层缓存隔离编译与分层预填回显",
-    "新增 1+2+2 多代理编制、单写者屏障原子结账、重抽废稿箱、真骰检定与满水位换新窗",
-    "全面移除 OpenMinis 上游链接与残留品牌文案，加固离线纯静态禁脚本状态卡沙箱"
+    "通用 SillyTavern 兼容增强：内置离线 ES6 EJS 沙箱、MVU YAML 解析与 .charx 导入，统一脚本与动态条目计数。",
+    "浅色阅读纸面 × 暗色外壳色彩修复：完整 17 角色配色、跨极性发送键/占位符对比度及弹窗焦点状态栏同步。",
+    "设置与子代理任务大合并：统一收口至系统设置，优化白话文案、角色卡与预设正则分层展示。",
+    "原卡状态栏安全折叠：收紧离线禁脚本请求校验，含脚本状态栏默认折叠轻提示并支持 48dp 自适应外壳。",
+    "净化内部标签与变量噪音：自动标题、废稿箱与热区变量屏蔽内部 XML 与技术字段，修复动作筹码重复追加。"
   ],
-  "signature": "MEYCIQCzFBiK2gl0WixgPj88so8gHo6yGjlieqn9vUVz5Eo0GgIhAL8sbGSG3LbHvHbf0FA55b0MObV6rhys/8emkVeNY/7h"
+  "signature": "MEYCIQDxX3TvJQqNJOo2ON61nz9W2/KepUrokECpwFkGmRQDmAIhALlmf7WDCaTcZl599hby8331SVa6pN/zhfr96+DdHWiw"
 }
