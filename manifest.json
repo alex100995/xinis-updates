@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T20:15:29.631Z",
+  "generatedAt": "2026-12-25T22:23:12.079Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-3d77e1ae7499",
-    "minAppVersionCode": 111,
+    "minAppVersionCode": 114,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-3d77e1ae7499-3d77e1ae7499.zip",
     "bundleSha256": "b8af956fda337edc1be54bc5c900589b5ceda9da1e606c42d8c31bcfc5cc12f8",
@@ -137,19 +137,16 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 122,
-    "versionName": "0.1.22-dev",
-    "file": "Xinis-122-arm64.apk",
-    "size": 69821638,
-    "sha256": "039e70b1ac24029717bedef8f41ecb2434bc893423ce68ecd4a14c80d1be5a79",
+    "versionCode": 123,
+    "versionName": "0.1.23-dev",
+    "file": "Xinis-123-arm64.apk",
+    "size": 69829830,
+    "sha256": "d454b0a4f97f270ae2c83be1498a0c770fc50ae810fe6a319c6bb626b1eb99f9",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.22-dev/Xinis-122-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.23-dev/Xinis-123-arm64.apk"
   },
   "changelog": [
-    "叙事工坊 2.0 实机全链路验收修复：剧情整理同步写入 AM 编年史账本与角色活页档案（支持单批回滚完整还原）。",
-    "一键长篇连载体验修复：统一总编立项 JSON 契约、修复自动拟题细纲书名缺失、连载书架随章节封档实时刷新进度。",
-    "互动暗线与多作家 UI 打磨：新增「+ 新增暗线」直录弹窗，全界面作家名中文化并去除内部类名/枚举/后缀泄露。",
-    "同步发布叙事工坊 2.0 完整底座：团队总管与双池隔离、统一资产编译、记忆 2.0、原生插图（默认折叠）与纯文字状态抽屉。"
+    "Xinis v0.1.23-dev (build 123)：全模式全页面双主题实机验收收口，修复 NARRATIVE_TEAM 控制轨与 Team 底栏裁切、统一 4 位内置作家中文规范名、完善连载完卷态/导出/分叉/回滚交互、优化原生文字状态抽屉与编译体检单排版、修复角色卡暗图渐变兜底封面与灯箱字幕对比度，全量 358/358 单测与实机 FATAL=0 通过。"
   ],
-  "signature": "MEUCIQChZZbP8LCNScpNzgCubWmJY1Q0IOC3Np5rznNt33SLGQIgQH6e/NoLBZ9wPJ8Uu2mV/Yf6aMsRmiMng/8Tosb/erE="
+  "signature": "MEUCIFrQS4gnGV+olazNq7lIlDKHmiFoy7SY2zF2IrUo7ei9AiEA1LAq65FgsiDhGpLAwbQx8stbUThD9+ZThF6DoEqC4aI="
 }
