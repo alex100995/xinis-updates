@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T22:23:12.079Z",
+  "generatedAt": "2026-12-26T10:16:17.177Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-3d77e1ae7499",
@@ -137,16 +137,16 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 123,
-    "versionName": "0.1.23-dev",
-    "file": "Xinis-123-arm64.apk",
-    "size": 69829830,
-    "sha256": "d454b0a4f97f270ae2c83be1498a0c770fc50ae810fe6a319c6bb626b1eb99f9",
+    "versionCode": 124,
+    "versionName": "0.1.24-dev",
+    "file": "Xinis-124-arm64.apk",
+    "size": 69842118,
+    "sha256": "45c17609962e77f12a6cdbe3a9a2b9568eb162113f6dfdef4bbd8fb26dd937eb",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.23-dev/Xinis-123-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.24-dev/Xinis-124-arm64.apk"
   },
   "changelog": [
-    "Xinis v0.1.23-dev (build 123)：全模式全页面双主题实机验收收口，修复 NARRATIVE_TEAM 控制轨与 Team 底栏裁切、统一 4 位内置作家中文规范名、完善连载完卷态/导出/分叉/回滚交互、优化原生文字状态抽屉与编译体检单排版、修复角色卡暗图渐变兜底封面与灯箱字幕对比度，全量 358/358 单测与实机 FATAL=0 通过。"
+    "Xinis v0.1.24-dev (build 124)：修复 Team 已交付任务灵动岛误判失败（支持任务类型与 covers 合并覆盖、工具写副作用实证留痕及非敏感诊断原因）、补齐子代理宿主步数与撤工具可观测性及零写盘提示、支持看板 TODO 复用 ~N 成员 ID 并完善契约说明、修复扁平三层 L0 架构图越层直连 impl/ 漏报、细化 archive_inspect PAX 报错与多层计数、修正 minis-debug 手册矛盾、runtime_info 增补构建类型与提交号、精简团队派发重复话术，365/365 单测全绿通过。"
   ],
-  "signature": "MEUCIFrQS4gnGV+olazNq7lIlDKHmiFoy7SY2zF2IrUo7ei9AiEA1LAq65FgsiDhGpLAwbQx8stbUThD9+ZThF6DoEqC4aI="
+  "signature": "MEQCIGzaDCxoXUa93OKocUz8Zthvw2YYIAislbh3R9AzMG0LAiBKqZwiPQmULhtgJ4i0GVhY+ApsnEmhYe5Si9pYIjitQg=="
 }
