@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T10:16:17.177Z",
+  "generatedAt": "2026-12-26T17:49:56.191Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-3d77e1ae7499",
@@ -137,16 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 124,
-    "versionName": "0.1.24-dev",
-    "file": "Xinis-124-arm64.apk",
-    "size": 69842118,
-    "sha256": "45c17609962e77f12a6cdbe3a9a2b9568eb162113f6dfdef4bbd8fb26dd937eb",
+    "versionCode": 125,
+    "versionName": "0.1.25-dev",
+    "file": "Xinis-125-arm64.apk",
+    "size": 69846214,
+    "sha256": "8d46765ef2b0dc16b3e18b969009f5b1302fe535b405d0f3def3d24d957bc416",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.24-dev/Xinis-124-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.25-dev/Xinis-125-arm64.apk"
   },
   "changelog": [
-    "Xinis v0.1.24-dev (build 124)：修复 Team 已交付任务灵动岛误判失败（支持任务类型与 covers 合并覆盖、工具写副作用实证留痕及非敏感诊断原因）、补齐子代理宿主步数与撤工具可观测性及零写盘提示、支持看板 TODO 复用 ~N 成员 ID 并完善契约说明、修复扁平三层 L0 架构图越层直连 impl/ 漏报、细化 archive_inspect PAX 报错与多层计数、修正 minis-debug 手册矛盾、runtime_info 增补构建类型与提交号、精简团队派发重复话术，365/365 单测全绿通过。"
+    "修复子代理超时后的续接判断，改善任务恢复与拒绝原因提示",
+    "完善历史执行记录查询及任务交付状态判断",
+    "修复预算倒计时、超时标记、空进度报告误判与架构图谱下钻误报",
+    "改善后台任务通知、灵动岛终态与暂停后的状态处理，支持原证覆盖升级"
   ],
-  "signature": "MEQCIGzaDCxoXUa93OKocUz8Zthvw2YYIAislbh3R9AzMG0LAiBKqZwiPQmULhtgJ4i0GVhY+ApsnEmhYe5Si9pYIjitQg=="
+  "signature": "MEUCIDPTScu0uz+dqb2X/DYmRBwXeDOnbf525D2OjrB/Uh+rAiEAqy4Md6BSDvd6/SC0HMyrCIK49vHgaEX/KfFHtwQFpkI="
 }
