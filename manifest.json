@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T17:49:56.191Z",
+  "generatedAt": "2026-12-28T00:01:51.835Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-3d77e1ae7499",
@@ -137,19 +137,20 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 125,
-    "versionName": "0.1.25-dev",
-    "file": "Xinis-125-arm64.apk",
-    "size": 69846214,
-    "sha256": "8d46765ef2b0dc16b3e18b969009f5b1302fe535b405d0f3def3d24d957bc416",
+    "versionCode": 126,
+    "versionName": "0.1.26-dev",
+    "file": "Xinis-126-arm64.apk",
+    "size": 69969094,
+    "sha256": "5a19f2b1ff6972dc745079c149ea06839b4a9cbae385b4835aad9e81f640a149",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.25-dev/Xinis-125-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.26-dev/Xinis-126-arm64.apk"
   },
   "changelog": [
-    "修复子代理超时后的续接判断，改善任务恢复与拒绝原因提示",
-    "完善历史执行记录查询及任务交付状态判断",
-    "修复预算倒计时、超时标记、空进度报告误判与架构图谱下钻误报",
-    "改善后台任务通知、灵动岛终态与暂停后的状态处理，支持原证覆盖升级"
+    "修复叙事工坊大体积预设与角色卡导入卡死，默认免模型本地无损直通，AI 精炼支持超时与随时取消",
+    "修复一键长篇连载立项卡死、状态竞态与异常断点回滚，强化残缺大纲与非字符串字段人工确认门控",
+    "修复总编模式消息报错、开场白落盘与原地切换，以及多入口预设和主笔绑定一致性",
+    "优化叙事工坊热键栏（亲密：关/开、行动建议）、工程权限隔离提示与底栏零横滑体验",
+    "保留历史会话及已有配置，支持原证覆盖升级"
   ],
-  "signature": "MEUCIDPTScu0uz+dqb2X/DYmRBwXeDOnbf525D2OjrB/Uh+rAiEAqy4Md6BSDvd6/SC0HMyrCIK49vHgaEX/KfFHtwQFpkI="
+  "signature": "MEYCIQCqSZeaHxPl60Vt3mH3BWel45m443FRIDRuAEP7KSl2pQIhAL7QxLs2Ur5ug3SjQgzDOOZ4VOLZ83uHBsfCuV4f1cR4"
 }
