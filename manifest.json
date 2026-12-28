@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T00:01:51.835Z",
+  "generatedAt": "2026-12-28T17:07:12.984Z",
   "channel": "public",
   "assetBundle": {
-    "version": "b-3d77e1ae7499",
+    "version": "b-f96bc85b698a",
     "minAppVersionCode": 114,
     "maxAppVersionCode": null,
-    "bundleFile": "assets-b-3d77e1ae7499-3d77e1ae7499.zip",
-    "bundleSha256": "b8af956fda337edc1be54bc5c900589b5ceda9da1e606c42d8c31bcfc5cc12f8",
+    "bundleFile": "assets-b-f96bc85b698a-f96bc85b698a.zip",
+    "bundleSha256": "c3aab2b2300a345477b6a37e514364ef08e73e1863070b8d0896cba2cfa7b833",
     "files": [
       {
         "path": "atlas108.js",
@@ -126,8 +126,8 @@
       },
       {
         "path": "xinis_narrative_builtins.json",
-        "size": 61241,
-        "sha256": "8df338f60d516f04c699e6f6e9b7569c1004014da62a995ff28dfe9a73633e68"
+        "size": 79389,
+        "sha256": "757f6a4ca5251032d9fac1475da85695de78f3419c8208e59f92792ca9c6c382"
       },
       {
         "path": "xinis_roles.json",
@@ -137,20 +137,20 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 126,
-    "versionName": "0.1.26-dev",
-    "file": "Xinis-126-arm64.apk",
-    "size": 69969094,
-    "sha256": "5a19f2b1ff6972dc745079c149ea06839b4a9cbae385b4835aad9e81f640a149",
+    "versionCode": 127,
+    "versionName": "0.1.27-dev",
+    "file": "Xinis-127-arm64.apk",
+    "size": 70296774,
+    "sha256": "cb49b01cb9824ee8bf0cd8850157af8797dace9678d70de05a6e8b9f15c81ca4",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.26-dev/Xinis-126-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.27-dev/Xinis-127-arm64.apk"
   },
   "changelog": [
-    "修复叙事工坊大体积预设与角色卡导入卡死，默认免模型本地无损直通，AI 精炼支持超时与随时取消",
-    "修复一键长篇连载立项卡死、状态竞态与异常断点回滚，强化残缺大纲与非字符串字段人工确认门控",
-    "修复总编模式消息报错、开场白落盘与原地切换，以及多入口预设和主笔绑定一致性",
-    "优化叙事工坊热键栏（亲密：关/开、行动建议）、工程权限隔离提示与底栏零横滑体验",
-    "保留历史会话及已有配置，支持原证覆盖升级"
+    "全新升级「小说模式」编辑部架构：内置 14 个专业创作岗位与 4 套主编预设，支持 12 项创作技能、5 种协作协议及真实任务派工闭环",
+    "全保真酒馆预设与资产引擎：取消 4,000 字静默截断，支持 MB 级预设无损装配，并从源头剥离冗余美化协议、保留创作自由",
+    "新增独立作品空间与小说阅读器：正文与会话解耦，支持目录跳章、三主题排版、选段修改回流与洁净导出",
+    "统一完全权限并强化 P0 数据隔离：故事全局变量独立隔离、跨会话/跨模式零串档、MVU 故障补偿重试与暂停即时断流",
+    "整合 v125/v126 稳定性修复，保留历史会话、角色卡与预设配置，支持原证覆盖升级"
   ],
-  "signature": "MEYCIQCqSZeaHxPl60Vt3mH3BWel45m443FRIDRuAEP7KSl2pQIhAL7QxLs2Ur5ug3SjQgzDOOZ4VOLZ83uHBsfCuV4f1cR4"
+  "signature": "MEQCICDoDYwn7lpspXXUUqCiHKTJLIC7ftKCDdbRjE9DuusVAiBrFHKjcSiy6aBJZ/F1vEd6WjKYWYOx8+yvx4CEs1TEqg=="
 }
