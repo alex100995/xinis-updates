@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T17:07:12.984Z",
+  "generatedAt": "2026-12-29T08:56:56.001Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-f96bc85b698a",
     "minAppVersionCode": 114,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-f96bc85b698a-f96bc85b698a.zip",
-    "bundleSha256": "c3aab2b2300a345477b6a37e514364ef08e73e1863070b8d0896cba2cfa7b833",
+    "bundleSha256": "75f17407aa075abc16a378636183f4cd9ec40768cc4b6f89c769e53835ae0b68",
     "files": [
       {
         "path": "atlas108.js",
@@ -137,20 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 127,
-    "versionName": "0.1.27-dev",
-    "file": "Xinis-127-arm64.apk",
-    "size": 70296774,
-    "sha256": "cb49b01cb9824ee8bf0cd8850157af8797dace9678d70de05a6e8b9f15c81ca4",
+    "versionCode": 128,
+    "versionName": "0.1.28-dev",
+    "file": "Xinis-128-arm64.apk",
+    "size": 70493382,
+    "sha256": "7113279207036cc7f876a26e49ef0e82e34b9a9e9031b32533b9694a172020e4",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.27-dev/Xinis-127-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.28-dev/Xinis-128-arm64.apk"
   },
   "changelog": [
-    "全新升级「小说模式」编辑部架构：内置 14 个专业创作岗位与 4 套主编预设，支持 12 项创作技能、5 种协作协议及真实任务派工闭环",
-    "全保真酒馆预设与资产引擎：取消 4,000 字静默截断，支持 MB 级预设无损装配，并从源头剥离冗余美化协议、保留创作自由",
-    "新增独立作品空间与小说阅读器：正文与会话解耦，支持目录跳章、三主题排版、选段修改回流与洁净导出",
-    "统一完全权限并强化 P0 数据隔离：故事全局变量独立隔离、跨会话/跨模式零串档、MVU 故障补偿重试与暂停即时断流",
-    "整合 v125/v126 稳定性修复，保留历史会话、角色卡与预设配置，支持原证覆盖升级"
+    "一键长篇连续自动创作闭环：一次确认自动完成整书规划、多章正文连续推进、落盘、阅读与洁净导出，支持200章2x3快捷网格与25章/批单任务规划",
+    "小说工作台与交互升级：局部禁用下滑误关闭，新增推荐长篇(3000~4500字)预设与完整自定义字数校验，切卡与护盾不覆盖字数偏好",
+    "全部会话工作区按最新有效对话时间自动降序重排，兼容置顶、重命名、移动、删除与草稿",
+    "任务取消计数四指标分离(计划/编辑部/团队/成员)与并发槽位即时回收，修复热更新备份孤儿槽与MVU跨回合结算隔离"
   ],
-  "signature": "MEQCICDoDYwn7lpspXXUUqCiHKTJLIC7ftKCDdbRjE9DuusVAiBrFHKjcSiy6aBJZ/F1vEd6WjKYWYOx8+yvx4CEs1TEqg=="
+  "signature": "MEQCIGbG/hG2lFFfwYRC73IinAoOgliABWwlMEu/icvmOWDAAiBGd8U1T7Rcf5fl8xrGBLib6f8OvDh1SDo+BlwzCcpIcw=="
 }
