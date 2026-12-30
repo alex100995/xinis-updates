@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-29T08:56:56.001Z",
+  "generatedAt": "2026-12-30T01:16:31.311Z",
   "channel": "public",
   "assetBundle": {
-    "version": "b-f96bc85b698a",
-    "minAppVersionCode": 114,
+    "version": "b-a6ceed119495",
+    "minAppVersionCode": 129,
     "maxAppVersionCode": null,
-    "bundleFile": "assets-b-f96bc85b698a-f96bc85b698a.zip",
-    "bundleSha256": "75f17407aa075abc16a378636183f4cd9ec40768cc4b6f89c769e53835ae0b68",
+    "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
+    "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
     "files": [
       {
         "path": "atlas108.js",
@@ -126,8 +126,8 @@
       },
       {
         "path": "xinis_narrative_builtins.json",
-        "size": 79389,
-        "sha256": "757f6a4ca5251032d9fac1475da85695de78f3419c8208e59f92792ca9c6c382"
+        "size": 357991,
+        "sha256": "817f8f224036eb2bab02662652438c1d868a4c7297dcd6d7291f3f37aeac07fb"
       },
       {
         "path": "xinis_roles.json",
@@ -137,19 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 128,
-    "versionName": "0.1.28-dev",
-    "file": "Xinis-128-arm64.apk",
-    "size": 70493382,
-    "sha256": "7113279207036cc7f876a26e49ef0e82e34b9a9e9031b32533b9694a172020e4",
+    "versionCode": 129,
+    "versionName": "0.1.29-dev",
+    "file": "Xinis-129-arm64.apk",
+    "size": 70685894,
+    "sha256": "5ec60d12dfa6b2ee146a740c88787812b61bd5c377116974f4c29d347a1586e4",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.28-dev/Xinis-128-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.29-dev/Xinis-129-arm64.apk"
   },
   "changelog": [
-    "一键长篇连续自动创作闭环：一次确认自动完成整书规划、多章正文连续推进、落盘、阅读与洁净导出，支持200章2x3快捷网格与25章/批单任务规划",
-    "小说工作台与交互升级：局部禁用下滑误关闭，新增推荐长篇(3000~4500字)预设与完整自定义字数校验，切卡与护盾不覆盖字数偏好",
-    "全部会话工作区按最新有效对话时间自动降序重排，兼容置顶、重命名、移动、删除与草稿",
-    "任务取消计数四指标分离(计划/编辑部/团队/成员)与并发槽位即时回收，修复热更新备份孤儿槽与MVU跨回合结算隔离"
+    "小说模式大幅减法重构：去除一键长篇、连载书架、12项技能与后台常驻条，回归「主编按指令调度专属作家」核心体验（原酒馆互动 RP 模式完全保留）",
+    "两大预设高保真提取为唯二内置专属作家「十四行诗·复何夕」与「我即浪潮」，完整保留破限握手、预填与传输护盾，严格隔离主编闲聊与工具污染",
+    "全新 <content> 流式正文提取器与主舞台默认展开实时卡片：逐字流式看双作家独立正文、一键切 Tab/单边改稿/采用入章，主舞台与阅读器零标签泄漏",
+    "兼容与回退保护：热更资产强制绑定 minAppVersionCode=129（避免旧版 v128 误套新资产），保留全部历史槽位与 v0.1.28-dev Release 随时可回退"
   ],
-  "signature": "MEQCIGbG/hG2lFFfwYRC73IinAoOgliABWwlMEu/icvmOWDAAiBGd8U1T7Rcf5fl8xrGBLib6f8OvDh1SDo+BlwzCcpIcw=="
+  "signature": "MEUCIG3pFei1O/3rQmeV6ojizriDWpQ3PbyRo7QdjkyLSsSRAiEAzobWSaqNt/jONQG/88LQzdAgT/5+3p7xahTUMoY9leo="
 }
