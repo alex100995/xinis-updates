@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T17:30:46.451Z",
+  "generatedAt": "2026-12-31T12:42:07.123Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-a6ceed119495",
-    "minAppVersionCode": 130,
+    "minAppVersionCode": 131,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
     "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
@@ -137,20 +137,18 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 130,
-    "versionName": "0.1.30-dev",
-    "file": "Xinis-130-arm64.apk",
-    "size": 70788294,
-    "sha256": "f71e862d54916534aa9e14bf90dc368fd82d99dbd9dca616424d7d1bc3f65f05",
+    "versionCode": 131,
+    "versionName": "0.1.31-dev",
+    "file": "Xinis-131-arm64.apk",
+    "size": 71046342,
+    "sha256": "a33dfc33a689bf2139e1b1ec6d0a7113c724cfa64917eadc885ce71cfc614606",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.30-dev/Xinis-130-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.31-dev/Xinis-131-arm64.apk"
   },
   "changelog": [
-    "小说模式前台极简+后台全专业重构：统一唯一「小说」入口，移除主屏悬浮稿件卡与酒馆 5-Tab/预设导入 UI，精简为「作品 / 作家与插画」双页签与极简模型路由",
-    "全角色默认开启定制破限：主编正式接入虚构文学出版总编契约与 NARRATIVE_MANAGER 护盾（自动升档至 L3），Gemini 叙事通道自动注 BLOCK_NONE，内置与自定义作家保底 L1+ 初始护盾并隐藏前端 L0-L3 旋钮",
-    "主编权限对标 Agent/Team 且严守隔离红线：完整保留大纲/创意/世界观/审稿/记史/查档/插图全部专业子代理，默认由主编自主审稿返工（最多 2 轮）后单口定稿内嵌纯净正文；支持在聊天中直接新增/修改自定义作家预设",
-    "内置 YSM 三槽记忆 + 动态世界演进 + 结构化全书大纲：支持章末自动结算（崩溃可恢复提交边界、蝴蝶效应脏章追踪、前章快照时点回溯、改稿跨卷清旧纪要与作者底牌/离场角色私密事实三路硬隔离）",
-    "插画功能 6+1 项核心修复：修复 OpenAI gpt-image-* 尺寸与参数、Gemini BLOCK_NONE 与拦截报错、ComfyUI 补全节点 4/8、AnchorProjector 标点归一化与段落兜底、直出插画脱钩旧 DNA、投影失败不吞错及全局默认+一键「测试生图」"
+    "全链路存储治理体系上线（分层盘点与硬链去重对账、固定保留与路径/软链防逃逸守卫、二阶段可续做清理回执、跨会话引用与活租约保护）",
+    "清理会话文件真实接入回收站（开启后工作区移入回收站、异常/受限严格阻断绝不静默直删，含局部续做闭环）",
+    "删会话即时停用外建定时任务、原子化清空消息记录防失败假清空、旧临时/缓存入口防软链与子树活跃保护、空闲 WAL 截断与脱敏报告导出"
   ],
-  "signature": "MEQCIBMra0qwP/LnvquHXv5XWeqglyO/MkMbCqY53XHCYY3jAiB/xnaUNAOWzq6ZLomKVR+9OO9s4SIvWQKxZ139x5uS8Q=="
+  "signature": "MEQCIGFl2E+DNUeXA5zz86w+mORw7t0YjGRb8me/PkOHgwYxAiABuWAX4JhDMVrhmDB9pZboqmbD4YimZWBvgi/gLFnC9Q=="
 }
