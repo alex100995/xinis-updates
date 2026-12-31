@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T12:42:07.123Z",
+  "generatedAt": "2026-12-31T19:17:16.043Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-a6ceed119495",
-    "minAppVersionCode": 131,
+    "minAppVersionCode": 132,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
     "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
@@ -137,18 +137,18 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 131,
-    "versionName": "0.1.31-dev",
-    "file": "Xinis-131-arm64.apk",
-    "size": 71046342,
-    "sha256": "a33dfc33a689bf2139e1b1ec6d0a7113c724cfa64917eadc885ce71cfc614606",
+    "versionCode": 132,
+    "versionName": "0.1.32-dev",
+    "file": "Xinis-132-arm64.apk",
+    "size": 75229193,
+    "sha256": "b29d523137d16abeecb14d1ed897a3b6fedcdcfc8debf14e973e0a7edb9f009e",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.31-dev/Xinis-131-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.32-dev/Xinis-132-arm64.apk"
   },
   "changelog": [
-    "全链路存储治理体系上线（分层盘点与硬链去重对账、固定保留与路径/软链防逃逸守卫、二阶段可续做清理回执、跨会话引用与活租约保护）",
-    "清理会话文件真实接入回收站（开启后工作区移入回收站、异常/受限严格阻断绝不静默直删，含局部续做闭环）",
-    "删会话即时停用外建定时任务、原子化清空消息记录防失败假清空、旧临时/缓存入口防软链与子树活跃保护、空闲 WAL 截断与脱敏报告导出"
+    "新增「设备管理与无线保活」：支持 Android 11+ 免电脑无线调试配对、通知栏直填 6 位配对码与本机加密 RSA 密钥",
+    "支持开机解锁、连上 Wi-Fi 与 Binder 掉线自动拉起官方 Shizuku，内置退避熔断、ROM 关开关自适应单次补偿及断 Wi-Fi 保活自检",
+    "与「保持无障碍在线」对称协调 WRITE_SECURE_SETTINGS 撤权，AI/CLI 零写入口，并携带 v131 发布后存储回收站防御性加固"
   ],
-  "signature": "MEQCIGFl2E+DNUeXA5zz86w+mORw7t0YjGRb8me/PkOHgwYxAiABuWAX4JhDMVrhmDB9pZboqmbD4YimZWBvgi/gLFnC9Q=="
+  "signature": "MEQCIF1vvvtmNURFk4BFbUndxXm7hMY15yzrTSXSrdP+hTh1AiBe03NpeB2K4BRkWrNrxK768TBFuolu9GLvAu3bMQoJHQ=="
 }
