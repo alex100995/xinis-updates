@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T19:17:16.043Z",
+  "generatedAt": "2027-01-01T16:45:26.757Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-a6ceed119495",
-    "minAppVersionCode": 132,
+    "minAppVersionCode": 136,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
     "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
@@ -137,18 +137,19 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 132,
-    "versionName": "0.1.32-dev",
-    "file": "Xinis-132-arm64.apk",
-    "size": 75229193,
-    "sha256": "b29d523137d16abeecb14d1ed897a3b6fedcdcfc8debf14e973e0a7edb9f009e",
+    "versionCode": 136,
+    "versionName": "0.1.36-dev",
+    "file": "Xinis-136-arm64.apk",
+    "size": 84214090,
+    "sha256": "af20c96bee3e614c2e382eab0e7acec4956d916c331d925fcb199040313b8144",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.32-dev/Xinis-132-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.36-dev/Xinis-136-arm64.apk"
   },
   "changelog": [
-    "新增「设备管理与无线保活」：支持 Android 11+ 免电脑无线调试配对、通知栏直填 6 位配对码与本机加密 RSA 密钥",
-    "支持开机解锁、连上 Wi-Fi 与 Binder 掉线自动拉起官方 Shizuku，内置退避熔断、ROM 关开关自适应单次补偿及断 Wi-Fi 保活自检",
-    "与「保持无障碍在线」对称协调 WRITE_SECURE_SETTINGS 撤权，AI/CLI 零写入口，并携带 v131 发布后存储回收站防御性加固"
+    "底座与能力中心：全量收口 132 反馈，新增 L0-L3 统一能力自检中心、Shizuku AIDL 参数通道、官方 Shizuku 伴生包一键离线验签安装与保活增强",
+    "后台自动化与双脑：Tier 1 离屏浏览器 SoM 标号与 40 步批处理；0-Token 本地快脑与离线中英文 OCR；实验性后台副屏默认开启实测入口并支持一键 6 项探针",
+    "文件与文档生态：全局文件 SHA-256 CAS 回滚账本、三层宽松 Diff、本地直读 PDF/Office/GB18030 文档、九套阅读皮肤与 4 套内置手机 SOP 技能",
+    "多代理治理与安全加固：异步自省记忆、提案门控 AGENTS.md、Team 8 轮证据验收、PRoot 零 Gradle 构包、8 处凭据仓密钥绑定 AEAD 加密及双主题 UI 精修"
   ],
-  "signature": "MEQCIF1vvvtmNURFk4BFbUndxXm7hMY15yzrTSXSrdP+hTh1AiBe03NpeB2K4BRkWrNrxK768TBFuolu9GLvAu3bMQoJHQ=="
+  "signature": "MEQCICqx0oVDKRFjSUjOBpPnjr7XvX+JcrqMpr7QtSAPojUCAiBQs6x1d5rd3axSzv0OUy41qME0fSKnGqousM34RZle3A=="
 }
