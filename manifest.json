@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-02T06:40:36.040Z",
+  "generatedAt": "2027-01-02T17:24:12.296Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-a6ceed119495",
-    "minAppVersionCode": 138,
+    "minAppVersionCode": 140,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
     "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
@@ -137,18 +137,18 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 138,
-    "versionName": "0.1.38-dev",
-    "file": "Xinis-138-arm64.apk",
-    "size": 84422986,
-    "sha256": "bfe5639e6f52a4e90fbaf0037e6f3ad6b4cd019db3b32ca2d2ebeb5c149a2b6e",
+    "versionCode": 140,
+    "versionName": "0.1.40-dev",
+    "file": "Xinis-140-arm64.apk",
+    "size": 84382026,
+    "sha256": "a9c8482d0d7a971bb5d335696239049a3818df224b80c250bab1f78926a7f2d9",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.38-dev/Xinis-138-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.40-dev/Xinis-140-arm64.apk"
   },
   "changelog": [
-    "虚拟副屏：同 UID 非导出无最近任务内部探针消除后台设置残留，支持静态帧复用、全输入 fail-closed 归属守卫与 schema v3 回执",
-    "设置-权限：单层中枢→叶页 DAG 重构消歧入口与循环跳转，三轮双主题视觉精修与诚实 OEM 自启动确认开关",
-    "浏览器/存储/账本/会话/自动化：修复 execute_js 业务 error 误报、存储 250k 诚实盘点、跨轮 ABA 撤销保护、只读同子会话续接、离线 ocr --file 与快脑 observe_only"
+    "原生稳定性 P0：拆解 OpenAIProvider 与 ChatViewModel 超大协程状态机，彻底消除 Android 17 ART DEX 溢出原生崩溃",
+    "CLI 与安全加固：会话 CLI 严格参数白名单与 HMAC-SHA256 绑定 v2 游标，Shizuku 零副作用帮助与存储扫描 per_bucket 严格校验",
+    "运行时与热更新：根治子任务终态后迟到提醒，前台通知高频刷新大幅降频，官方热更域名兼容 VPN Fake-IP 且浏览器 SSRF 维持严格拦截，离线 OCR 位图回收加固"
   ],
-  "signature": "MEQCID+iedK+5duUsq8QRKg835SYmq+VkjFXPAl7524/YVkGAiB+jRZkoMXOLrW93+ZCk92Hn/5tKsZH4CZ+v9wS7/RamA=="
+  "signature": "MEQCIFF9CHTO8gz52qEAQzIwjFsUi8b1oD+zB/5YPiLPwY6ZAiBe5r4MMgXlnwkdy1NfJPmNZYGBM/LI3sQLLOneUHlrsw=="
 }
