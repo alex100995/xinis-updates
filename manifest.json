@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T21:31:50.651Z",
+  "generatedAt": "2027-01-02T06:40:36.040Z",
   "channel": "public",
   "assetBundle": {
     "version": "b-a6ceed119495",
-    "minAppVersionCode": 137,
+    "minAppVersionCode": 138,
     "maxAppVersionCode": null,
     "bundleFile": "assets-b-a6ceed119495-a6ceed119495.zip",
     "bundleSha256": "5b05f49296496c5c9a1af8b997897026fdf09f255b87b85f596d166d75491367",
@@ -137,18 +137,18 @@
     ]
   },
   "apkRelease": {
-    "versionCode": 137,
-    "versionName": "0.1.37-dev",
-    "file": "Xinis-137-arm64.apk",
-    "size": 84357450,
-    "sha256": "316e18617a9288e960bb50635d2d79f2d300a43f4e247c63abae6ecf0a8c4d36",
+    "versionCode": 138,
+    "versionName": "0.1.38-dev",
+    "file": "Xinis-138-arm64.apk",
+    "size": 84422986,
+    "sha256": "bfe5639e6f52a4e90fbaf0037e6f3ad6b4cd019db3b32ca2d2ebeb5c149a2b6e",
     "certSha256": "29d7c031ffa17ad7ef2e51afae99407e9f8c717407e7a0c47c3ee96c73b91569",
-    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.37-dev/Xinis-137-arm64.apk"
+    "downloadUrl": "https://github.com/alex100995/xinis-updates/releases/download/v0.1.38-dev/Xinis-138-arm64.apk"
   },
   "changelog": [
-    "P0 子代理稳定与恢复：派发前资质校验与 Keystore 读取全面移出主线程消除 ANR；新增两阶段派发状态机、取消代次优先与崩溃幂等防重复送达",
-    "P1 文件与网络加固：兼容安卓 /data/user/0 宿主路径授权且严守软链防逃逸；两阶段 CAS 回滚防并发覆写；RFC 2544 Fake-IP 零地址泄露诊断与网络切换代次失效",
-    "P2 浏览器与终端能力：修复 WebView 帧同步与私有快照租约回收、PDF Identity-H 中英文提取、分层内存统计、五维无线保活诊断、离线 OCR/快脑受保护面拦截与虚拟副屏加固"
+    "虚拟副屏：同 UID 非导出无最近任务内部探针消除后台设置残留，支持静态帧复用、全输入 fail-closed 归属守卫与 schema v3 回执",
+    "设置-权限：单层中枢→叶页 DAG 重构消歧入口与循环跳转，三轮双主题视觉精修与诚实 OEM 自启动确认开关",
+    "浏览器/存储/账本/会话/自动化：修复 execute_js 业务 error 误报、存储 250k 诚实盘点、跨轮 ABA 撤销保护、只读同子会话续接、离线 ocr --file 与快脑 observe_only"
   ],
-  "signature": "MEUCIBiSJsDBThDswtJAWyG/916aeODZt4vR0vUIXYkrEvwSAiEAqHKIXoGcKGM3s5G39E0gjpSSN9msstpR4YpwBVmloek="
+  "signature": "MEQCID+iedK+5duUsq8QRKg835SYmq+VkjFXPAl7524/YVkGAiB+jRZkoMXOLrW93+ZCk92Hn/5tKsZH4CZ+v9wS7/RamA=="
 }
